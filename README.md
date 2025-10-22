@@ -7,7 +7,7 @@ A [brief, one-sentence description, e.g., turn-based strategy game built in Reac
 ## 🔗 Live Demo / Deployments
 
 - **Play Online:**
-
+Live -- https://georgemachaidze.github.io/board-game/?mock=true
 ---
 
 ## ✨ Project Showcase and Key Features
